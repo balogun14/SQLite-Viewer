@@ -5,7 +5,7 @@ display-name = "SQLite Viewer"
 description = "SQLite-aware SQL editing support for Lapce: keyword/function completions, hover hints, and SQL execution via sqlite3."
 wasm = "bin/lapce-sqlite-viewer.wasm"
 icon = "icon.svg"
-repository = "https://github.com/awwal/lapce-sqlite-viewer"
+repository = "https://github.com/balogun14/SQLite-Viewer"
 
 [activation]
 language = ["sql"]
