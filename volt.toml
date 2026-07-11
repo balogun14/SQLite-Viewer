@@ -1,0 +1,24 @@
+name = "sqlite-viewer"
+version = "0.1.0"
+author = "awwal"
+display-name = "SQLite Viewer"
+description = "SQLite-aware SQL editing support for Lapce: keyword/function completions, hover hints, and SQL execution via sqlite3."
+wasm = "bin/lapce-sqlite-viewer.wasm"
+icon = "icon.svg"
+repository = "https://github.com/awwal/lapce-sqlite-viewer"
+
+[activation]
+language = ["sql"]
+workspace-contains = ["**/*.sql", "**/*.sqlite", "**/*.sqlite3", "**/*.db"]
+
+[config."sqlite.sqlite3Path"]
+default = "sqlite3"
+description = "Path to the sqlite3 executable. Leave as 'sqlite3' to use the binary on PATH."
+
+[config."sqlite.databasePath"]
+default = ""
+description = "Path to the SQLite database used when executeOnSave is enabled."
+
+[config."sqlite.executeOnSave"]
+default = false
+description = "Run the current SQL file against databasePath when the file is saved."
