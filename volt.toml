@@ -1,5 +1,5 @@
 name = "sqlite-viewer"
-version = "0.1.0"
+version = "0.1.1"
 author = "awwal"
 display-name = "SQLite Viewer"
 description = "SQLite-aware SQL editing support for Lapce: keyword/function completions, hover hints, and SQL execution via sqlite3."
